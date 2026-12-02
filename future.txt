@@ -1,2 +1,2 @@
 what improvements?
-
+- Update dependencies and flutter version in .yml
